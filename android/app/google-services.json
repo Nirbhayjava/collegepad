@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619381699929",
+    "project_id": "collegepadproject",
+    "storage_bucket": "collegepadproject.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619381699929:android:2fda9153c96831d2a18848",
+        "android_client_info": {
+          "package_name": "com.example.collegeproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1BHMNP84Lxp7wlVWMJxcbuiJyseV5SVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
